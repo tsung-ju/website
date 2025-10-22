@@ -26,7 +26,7 @@ My research focuses on modal type theory and its use in typed meta-programming.
 - Multi-Stage Programming with Splice Variables.\
   **Tsung-Ju Chiang** and Ningning Xie\
   [ICFP 2025](https://icfp25.sigplan.org/)
-  [\[web intro\]](/icfp25)
+  [\[web demo\]](/icfp25)
   [\[pdf\]](/icfp25/Multi-Stage%20Programming%20with%20Splice%20Variables.pdf)
   [\[formalization\]](/icfp25/agda/Everything.html)\
   ACM SIGPLAN Distinguished Paper Award
