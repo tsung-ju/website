@@ -13,6 +13,11 @@ I was a master's student
 in the [PLSE group](https://www.cs.toronto.edu/~prose/)
 at the [University of Toronto](https://www.utoronto.ca/),
 working with [Prof. Ningning Xie](https://xnning.github.io).
+Before that,
+I was a research assistant at Academia Sinica, Taiwan,
+working with [Dr. Shin-Cheng Mu](https://www.iis.sinica.edu.tw/~scmu/),
+[Dr. Liang-Ting Chen](https://l-tchen.github.io/), and
+[Dr. Hsiang-Shang Ko](https://josh-hs-ko.github.io/).
 
 My research focuses on modal type theory and its use in typed meta-programming.
 
