@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./Agda.css" />
+    <title>Categories.Functor.Presheaf</title>
+    <link rel="stylesheet" href="/fonts/JuliaMono.css" />
+    <style>
+      body {
+        font-family: JuliaMono, monospace;
+        font-size: 13px;
+        display: flex;
+        flex-flow: row nowrap;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-weight: unset;
+        text-wrap: balance;
+      }
+      p {
+        text-wrap: pretty;
+      }
+      nav {
+        position: relative;
+        font-size: 12px;
+        line-height: 1.5;
+        padding: 2px;
+        margin-right: 2em;
+      }
+      nav a {
+        display: block;
+        color: unset;
+      }
+      .module-tree {
+        list-style-type: none;
+        padding-left: 2ch;
+        margin: 0;
+      }
+      nav > .module-tree {
+        padding-left: 0;
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 1lh;
+      }
+      .module-tree a:any-link:hover {
+        color: #A020F0 !important;
+      }
+      .current-module {
+        color: #A020F0;
+        font-weight: bold;
+      }
+      .Agda {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <nav>
+      
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Everything.html" class="">
+                Everything
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a>Data</a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Data.StagedList.html" class="">
+                StagedList
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Data.StagedTree.html" class="">
+                StagedTree
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a>CtxTyp</a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="CtxTyp.Context.html" class="">
+                Context
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Term.html" class="">
+                Term
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="CtxTyp.Term.Properties.html" class="">
+                Properties
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Depth.html" class="">
+                Depth
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Substitution.html" class="">
+                Substitution
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="CtxTyp.Substitution.Properties.html" class="">
+                Properties
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Reduction.html" class="">
+                Reduction
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Examples.html" class="">
+                Examples
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Denotational.html" class="">
+                Denotational
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="CtxTyp.Denotational.Adequacy.html" class="">
+                Adequacy
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.html" class="">
+                Categorical
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.Presheaves.html" class="">
+                Presheaves
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.Laws.html" class="">
+                Laws
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.Renaming.html" class="">
+                Renaming
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.Substitution.html" class="">
+                Substitution
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.Soundness.html" class="">
+                Soundness
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="CtxTyp.Categorical.Adequacy.html" class="">
+                Adequacy
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a>Splice</a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Splice.Context.html" class="">
+                Context
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Splice.Term.html" class="">
+                Term
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Splice.Translate.html" class="">
+                Translate
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a>Pat</a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Pat.Context.html" class="">
+                Context
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Pat.Context.Equality.html" class="">
+                Equality
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Term.html" class="">
+                Term
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Pat.Term.Equality.html" class="">
+                Equality
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Term.Properties.html" class="">
+                Properties
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Matching.html" class="">
+                Matching
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Depth.html" class="">
+                Depth
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Substitution.html" class="">
+                Substitution
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Pat.Substitution.Properties.html" class="">
+                Properties
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Rewriting.html" class="">
+                Rewriting
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Reduction.html" class="">
+                Reduction
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Examples.html" class="">
+                Examples
+              </a>
+            
+            
+          </li>
+        
+          <li>
+            
+              <a href="Pat.Denotational.html" class="">
+                Denotational
+              </a>
+            
+            
+              
+      <ul class="module-tree">
+        
+          <li>
+            
+              <a href="Pat.Denotational.Adequacy.html" class="">
+                Adequacy
+              </a>
+            
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+      </ul>
+    
+            
+          </li>
+        
+      </ul>
+    
+    </nav>
+    <pre class="Agda"><!DOCTYPE HTML>
+<html><head><meta charset="utf-8"><title>Categories.Functor.Presheaf</title><link rel="stylesheet" href="Agda.css"></head><body><pre class="Agda"><a id="1" class="Symbol">{-#</a> <a id="5" class="Keyword">OPTIONS</a> <a id="13" class="Pragma">--without-K</a> <a id="25" class="Pragma">--safe</a> <a id="32" class="Symbol">#-}</a>
+
+<a id="37" class="Keyword">module</a> <a id="44" href="Categories.Functor.Presheaf.html" class="Module">Categories.Functor.Presheaf</a> <a id="72" class="Keyword">where</a>
+
+<a id="79" class="Keyword">open</a> <a id="84" class="Keyword">import</a> <a id="91" href="Categories.Category.html" class="Module">Categories.Category</a>
+<a id="111" class="Keyword">open</a> <a id="116" class="Keyword">import</a> <a id="123" href="Categories.Functor.html" class="Module">Categories.Functor</a>
+
+<a id="Presheaf"></a><a id="143" href="Categories.Functor.Presheaf.html#143" class="Function">Presheaf</a> <a id="152" class="Symbol">:</a> <a id="154" class="Symbol">∀</a> <a id="156" class="Symbol">{</a><a id="157" href="Categories.Functor.Presheaf.html#157" class="Bound">o</a> <a id="159" href="Categories.Functor.Presheaf.html#159" class="Bound">ℓ</a> <a id="161" href="Categories.Functor.Presheaf.html#161" class="Bound">e</a><a id="162" class="Symbol">}</a> <a id="164" class="Symbol">{</a><a id="165" href="Categories.Functor.Presheaf.html#165" class="Bound">o′</a> <a id="168" href="Categories.Functor.Presheaf.html#168" class="Bound">ℓ′</a> <a id="171" href="Categories.Functor.Presheaf.html#171" class="Bound">e′</a><a id="173" class="Symbol">}</a> <a id="175" class="Symbol">(</a><a id="176" href="Categories.Functor.Presheaf.html#176" class="Bound">C</a> <a id="178" class="Symbol">:</a> <a id="180" href="Categories.Category.Core.html#442" class="Record">Category</a> <a id="189" href="Categories.Functor.Presheaf.html#157" class="Bound">o</a> <a id="191" href="Categories.Functor.Presheaf.html#159" class="Bound">ℓ</a> <a id="193" href="Categories.Functor.Presheaf.html#161" class="Bound">e</a><a id="194" class="Symbol">)</a> <a id="196" class="Symbol">(</a><a id="197" href="Categories.Functor.Presheaf.html#197" class="Bound">V</a> <a id="199" class="Symbol">:</a> <a id="201" href="Categories.Category.Core.html#442" class="Record">Category</a> <a id="210" href="Categories.Functor.Presheaf.html#165" class="Bound">o′</a> <a id="213" href="Categories.Functor.Presheaf.html#168" class="Bound">ℓ′</a> <a id="216" href="Categories.Functor.Presheaf.html#171" class="Bound">e′</a><a id="218" class="Symbol">)</a> <a id="220" class="Symbol">→</a> <a id="222" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="226" class="Symbol">_</a>
+<a id="228" href="Categories.Functor.Presheaf.html#143" class="Function">Presheaf</a> <a id="237" href="Categories.Functor.Presheaf.html#237" class="Bound">C</a> <a id="239" href="Categories.Functor.Presheaf.html#239" class="Bound">V</a> <a id="241" class="Symbol">=</a> <a id="243" href="Categories.Functor.Core.html#248" class="Record">Functor</a> <a id="251" href="Categories.Category.Core.html#3118" class="Function">C.op</a> <a id="256" href="Categories.Functor.Presheaf.html#239" class="Bound">V</a>
+  <a id="260" class="Keyword">where</a> <a id="266" class="Keyword">module</a> <a id="273" href="Categories.Functor.Presheaf.html#273" class="Module">C</a> <a id="275" class="Symbol">=</a> <a id="277" href="Categories.Category.Core.html#442" class="Module">Category</a> <a id="286" href="Categories.Functor.Presheaf.html#237" class="Bound">C</a>
+</pre></body></html></pre>
+  </body>
+</html>
