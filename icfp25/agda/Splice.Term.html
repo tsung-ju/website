@@ -216,75 +216,6 @@
             
           </li>
         
-          <li>
-            
-              <a href="CtxTyp.Categorical.html" class="">
-                Categorical
-              </a>
-            
-            
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Presheaves.html" class="">
-                Presheaves
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Laws.html" class="">
-                Laws
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Renaming.html" class="">
-                Renaming
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Substitution.html" class="">
-                Substitution
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Soundness.html" class="">
-                Soundness
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Adequacy.html" class="">
-                Adequacy
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
-            
-          </li>
-        
       </ul>
     
             
@@ -381,15 +312,6 @@
             
           </li>
         
-          <li>
-            
-              <a href="Pat.Term.Properties.html" class="">
-                Properties
-              </a>
-            
-            
-          </li>
-        
       </ul>
     
             
@@ -419,21 +341,6 @@
                 Substitution
               </a>
             
-            
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="Pat.Substitution.Properties.html" class="">
-                Properties
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
             
           </li>
         
@@ -471,21 +378,6 @@
               </a>
             
             
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="Pat.Denotational.Adequacy.html" class="">
-                Adequacy
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
-            
           </li>
         
       </ul>
@@ -496,8 +388,7 @@
       </ul>
     
     </nav>
-    <pre class="Agda"><!DOCTYPE HTML>
-<html><head><meta charset="utf-8"><title>Splice.Term</title><link rel="stylesheet" href="Agda.css"></head><body><pre class="Agda"><a id="1" class="Comment">{-|
+    <pre class="Agda"><a id="1" class="Comment">{-|
 This module defines intrinsically well-typed terms for Davies&#39; λ○ calculus,
 as described in &quot;A Temporal-Logic Approach to Binding-Time Analysis.&quot;
 It also defines renaming and substitution operations for terms.
@@ -509,13 +400,13 @@ the PLFA book.
 <a id="300" class="Symbol">{-#</a> <a id="304" class="Keyword">OPTIONS</a> <a id="312" class="Pragma">--safe</a> <a id="319" class="Symbol">#-}</a>
 <a id="323" class="Keyword">module</a> <a id="330" href="Splice.Term.html" class="Module">Splice.Term</a> <a id="342" class="Keyword">where</a>
 
-<a id="349" class="Keyword">open</a> <a id="354" class="Keyword">import</a> <a id="361" href="Data.Nat.html" class="Module">Data.Nat</a> <a id="370" class="Keyword">using</a> <a id="376" class="Symbol">(</a><a id="377" href="Data.Nat.Base.html#1062" class="Datatype">ℕ</a><a id="378" class="Symbol">;</a> <a id="380" href="Agda.Builtin.Nat.html#251" class="InductiveConstructor">suc</a><a id="383" class="Symbol">;</a> <a id="385" href="Agda.Builtin.Nat.html#238" class="InductiveConstructor">zero</a><a id="389" class="Symbol">;</a> <a id="391" href="Data.Nat.Base.html#8780" class="Function Operator">_≥‴_</a><a id="395" class="Symbol">;</a> <a id="397" href="Data.Nat.Base.html#8751" class="InductiveConstructor">≤‴-refl</a><a id="404" class="Symbol">;</a> <a id="406" href="Data.Nat.Base.html#8711" class="InductiveConstructor">≤‴-step</a><a id="413" class="Symbol">)</a>
+<a id="349" class="Keyword">open</a> <a id="354" class="Keyword">import</a> <a id="361" href="Data.Nat.html" class="Module">Data.Nat</a> <a id="370" class="Keyword">using</a> <a id="376" class="Symbol">(</a><a id="377" href="Agda.Builtin.Nat.html#203" class="Datatype">ℕ</a><a id="378" class="Symbol">;</a> <a id="380" href="Agda.Builtin.Nat.html#234" class="InductiveConstructor">suc</a><a id="383" class="Symbol">;</a> <a id="385" href="Agda.Builtin.Nat.html#221" class="InductiveConstructor">zero</a><a id="389" class="Symbol">;</a> <a id="391" href="Data.Nat.Base.html#8799" class="Function Operator">_≥‴_</a><a id="395" class="Symbol">;</a> <a id="397" href="Data.Nat.Base.html#8770" class="InductiveConstructor">≤‴-refl</a><a id="404" class="Symbol">;</a> <a id="406" href="Data.Nat.Base.html#8730" class="InductiveConstructor">≤‴-step</a><a id="413" class="Symbol">)</a>
 
 <a id="416" class="Keyword">open</a> <a id="421" class="Keyword">import</a> <a id="428" href="Splice.Context.html" class="Module">Splice.Context</a>
 
-<a id="444" class="Keyword">data</a> <a id="Term"></a><a id="449" href="Splice.Term.html#449" class="Datatype">Term</a> <a id="454" class="Symbol">:</a> <a id="456" class="Symbol">(</a><a id="457" href="Splice.Term.html#457" class="Bound">n</a> <a id="459" class="Symbol">:</a> <a id="461" href="Data.Nat.Base.html#1062" class="Datatype">ℕ</a><a id="462" class="Symbol">)</a> <a id="464" class="Symbol">→</a> <a id="466" href="Splice.Context.html#681" class="Datatype">Context</a> <a id="474" class="Symbol">→</a> <a id="476" href="Splice.Context.html#370" class="Datatype">Type</a> <a id="481" href="Splice.Term.html#457" class="Bound">n</a> <a id="483" class="Symbol">→</a> <a id="485" href="Agda.Primitive.html#446" class="Primitive">Set</a>
+<a id="444" class="Keyword">data</a> <a id="Term"></a><a id="449" href="Splice.Term.html#449" class="Datatype">Term</a> <a id="454" class="Symbol">:</a> <a id="456" class="Symbol">(</a><a id="457" href="Splice.Term.html#457" class="Bound">n</a> <a id="459" class="Symbol">:</a> <a id="461" href="Agda.Builtin.Nat.html#203" class="Datatype">ℕ</a><a id="462" class="Symbol">)</a> <a id="464" class="Symbol">→</a> <a id="466" href="Splice.Context.html#681" class="Datatype">Context</a> <a id="474" class="Symbol">→</a> <a id="476" href="Splice.Context.html#370" class="Datatype">Type</a> <a id="481" href="Splice.Term.html#457" class="Bound">n</a> <a id="483" class="Symbol">→</a> <a id="485" href="Agda.Primitive.html#388" class="Primitive">Set</a>
 <a id="489" class="Keyword">infix</a> <a id="495" class="Number">4</a> <a id="497" href="Splice.Term.html#449" class="Datatype">Term</a>
-<a id="502" class="Keyword">syntax</a> Term <a id="514" class="Bound">n</a> <a id="516" class="Bound">Γ</a> <a id="518" class="Bound">A</a> <a id="520" class="Symbol">=</a> <a id="522" class="Bound">Γ</a> <a id="524" class="Datatype">⊢</a> <a id="526" class="Bound">A</a> <a id="528" class="Datatype">^</a> <a id="530" class="Bound">n</a>
+<a id="502" class="Keyword">syntax</a> <a id="509" href="Splice.Term.html#449" class="Datatype">Term</a> <a id="514" class="Bound">n</a> <a id="516" class="Bound">Γ</a> <a id="518" class="Bound">A</a> <a id="520" class="Symbol">=</a> <a id="522" class="Bound">Γ</a> <a id="524" class="Datatype">⊢</a> <a id="526" class="Bound">A</a> <a id="528" class="Datatype">^</a> <a id="530" class="Bound">n</a>
 
 <a id="533" class="Keyword">infix</a> <a id="539" class="Number">5</a> <a id="541" href="Splice.Term.html#1185" class="InductiveConstructor Operator">`λ_</a>
 <a id="545" class="Keyword">infixl</a> <a id="552" class="Number">7</a> <a id="554" href="Splice.Term.html#1289" class="InductiveConstructor Operator">_·_</a>
@@ -567,7 +458,7 @@ We add additional rules for the boolean type, which are standard.
 
   <a id="1382" class="Comment">-- Rule ◯I</a>
   <a id="Term.⟨_⟩"></a><a id="1395" href="Splice.Term.html#1395" class="InductiveConstructor Operator">⟨_⟩</a>
-    <a id="1403" class="Symbol">:</a> <a id="1405" class="Symbol">(</a><a id="1406" href="Splice.Term.html#1406" class="Bound">e</a> <a id="1408" class="Symbol">:</a> <a id="1410" href="Splice.Context.html#866" class="Generalizable">Γ</a> <a id="1412" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="1414" href="Splice.Context.html#487" class="Generalizable">A</a> <a id="1416" href="Splice.Term.html#449" class="Datatype">^</a> <a id="1418" href="Agda.Builtin.Nat.html#251" class="InductiveConstructor">suc</a> <a id="1422" href="Splice.Context.html#324" class="Generalizable">n</a><a id="1423" class="Symbol">)</a>
+    <a id="1403" class="Symbol">:</a> <a id="1405" class="Symbol">(</a><a id="1406" href="Splice.Term.html#1406" class="Bound">e</a> <a id="1408" class="Symbol">:</a> <a id="1410" href="Splice.Context.html#866" class="Generalizable">Γ</a> <a id="1412" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="1414" href="Splice.Context.html#487" class="Generalizable">A</a> <a id="1416" href="Splice.Term.html#449" class="Datatype">^</a> <a id="1418" href="Agda.Builtin.Nat.html#234" class="InductiveConstructor">suc</a> <a id="1422" href="Splice.Context.html#324" class="Generalizable">n</a><a id="1423" class="Symbol">)</a>
       <a id="1431" class="Comment">-------------</a>
     <a id="1449" class="Symbol">→</a> <a id="1451" href="Splice.Context.html#866" class="Generalizable">Γ</a> <a id="1453" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="1455" href="Splice.Context.html#399" class="InductiveConstructor">◯</a> <a id="1457" href="Splice.Context.html#487" class="Generalizable">A</a> <a id="1459" href="Splice.Term.html#449" class="Datatype">^</a> <a id="1461" href="Splice.Context.html#324" class="Generalizable">n</a>
 
@@ -575,7 +466,7 @@ We add additional rules for the boolean type, which are standard.
   <a id="Term.$_"></a><a id="1479" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$_</a>
     <a id="1486" class="Symbol">:</a> <a id="1488" class="Symbol">(</a><a id="1489" href="Splice.Term.html#1489" class="Bound">e</a> <a id="1491" class="Symbol">:</a> <a id="1493" href="Splice.Context.html#866" class="Generalizable">Γ</a> <a id="1495" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="1497" href="Splice.Context.html#399" class="InductiveConstructor">◯</a> <a id="1499" href="Splice.Context.html#487" class="Generalizable">A</a> <a id="1501" href="Splice.Term.html#449" class="Datatype">^</a> <a id="1503" href="Splice.Context.html#324" class="Generalizable">n</a><a id="1504" class="Symbol">)</a>
       <a id="1512" class="Comment">----------------</a>
-    <a id="1533" class="Symbol">→</a> <a id="1535" href="Splice.Context.html#866" class="Generalizable">Γ</a> <a id="1537" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="1539" href="Splice.Context.html#487" class="Generalizable">A</a> <a id="1541" href="Splice.Term.html#449" class="Datatype">^</a> <a id="1543" href="Agda.Builtin.Nat.html#251" class="InductiveConstructor">suc</a> <a id="1547" href="Splice.Context.html#324" class="Generalizable">n</a>
+    <a id="1533" class="Symbol">→</a> <a id="1535" href="Splice.Context.html#866" class="Generalizable">Γ</a> <a id="1537" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="1539" href="Splice.Context.html#487" class="Generalizable">A</a> <a id="1541" href="Splice.Term.html#449" class="Datatype">^</a> <a id="1543" href="Agda.Builtin.Nat.html#234" class="InductiveConstructor">suc</a> <a id="1547" href="Splice.Context.html#324" class="Generalizable">n</a>
 
 <a id="1550" class="Comment">-- | let-expression encoded as an abstraction followed by an application.</a>
 <a id="`let_`in_"></a><a id="1624" href="Splice.Term.html#1624" class="Function Operator">`let_`in_</a>
@@ -603,7 +494,7 @@ We add additional rules for the boolean type, which are standard.
 <a id="2248" href="Splice.Term.html#1922" class="Function">rename</a> <a id="2255" href="Splice.Term.html#2255" class="Bound">ρ</a> <a id="2257" class="Symbol">(</a><a id="2258" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$</a> <a id="2260" href="Splice.Term.html#2260" class="Bound">e</a><a id="2261" class="Symbol">)</a> <a id="2263" class="Symbol">=</a> <a id="2265" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$</a> <a id="2267" href="Splice.Term.html#1922" class="Function">rename</a> <a id="2274" href="Splice.Term.html#2255" class="Bound">ρ</a> <a id="2276" href="Splice.Term.html#2260" class="Bound">e</a>
 
 <a id="2279" class="Comment">-- | Substitutions, which map variables in one context to terms in another.</a>
-<a id="Subst"></a><a id="2355" href="Splice.Term.html#2355" class="Function">Subst</a> <a id="2361" class="Symbol">:</a> <a id="2363" href="Splice.Context.html#681" class="Datatype">Context</a> <a id="2371" class="Symbol">→</a> <a id="2373" href="Splice.Context.html#681" class="Datatype">Context</a> <a id="2381" class="Symbol">→</a> <a id="2383" href="Agda.Primitive.html#446" class="Primitive">Set</a>
+<a id="Subst"></a><a id="2355" href="Splice.Term.html#2355" class="Function">Subst</a> <a id="2361" class="Symbol">:</a> <a id="2363" href="Splice.Context.html#681" class="Datatype">Context</a> <a id="2371" class="Symbol">→</a> <a id="2373" href="Splice.Context.html#681" class="Datatype">Context</a> <a id="2381" class="Symbol">→</a> <a id="2383" href="Agda.Primitive.html#388" class="Primitive">Set</a>
 <a id="2387" href="Splice.Term.html#2355" class="Function">Subst</a> <a id="2393" href="Splice.Term.html#2393" class="Bound">Γ</a> <a id="2395" href="Splice.Term.html#2395" class="Bound">Γ′</a> <a id="2398" class="Symbol">=</a> <a id="2400" class="Symbol">∀</a> <a id="2402" class="Symbol">{</a><a id="2403" href="Splice.Term.html#2403" class="Bound">m</a><a id="2404" class="Symbol">}</a> <a id="2406" class="Symbol">{</a><a id="2407" href="Splice.Term.html#2407" class="Bound">A</a><a id="2408" class="Symbol">}</a> <a id="2410" class="Symbol">→</a> <a id="2412" href="Splice.Term.html#2393" class="Bound">Γ</a> <a id="2414" href="Splice.Context.html#1008" class="Datatype">∋</a> <a id="2416" href="Splice.Term.html#2407" class="Bound">A</a> <a id="2418" href="Splice.Context.html#1008" class="Datatype">^</a> <a id="2420" href="Splice.Term.html#2403" class="Bound">m</a> <a id="2422" class="Symbol">→</a> <a id="2424" href="Splice.Term.html#2395" class="Bound">Γ′</a> <a id="2427" href="Splice.Term.html#449" class="Datatype">⊢</a> <a id="2429" href="Splice.Term.html#2407" class="Bound">A</a> <a id="2431" href="Splice.Term.html#449" class="Datatype">^</a> <a id="2433" href="Splice.Term.html#2403" class="Bound">m</a>
 
 <a id="2436" class="Comment">-- | Extend a substitution with a new variable.</a>
@@ -620,6 +511,6 @@ We add additional rules for the boolean type, which are standard.
 <a id="2814" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2820" href="Splice.Term.html#2820" class="Bound">σ</a> <a id="2822" class="Symbol">(</a><a id="2823" href="Splice.Term.html#1185" class="InductiveConstructor Operator">`λ</a> <a id="2826" href="Splice.Term.html#2826" class="Bound">e</a><a id="2827" class="Symbol">)</a> <a id="2829" class="Symbol">=</a> <a id="2831" href="Splice.Term.html#1185" class="InductiveConstructor Operator">`λ</a> <a id="2834" class="Symbol">(</a><a id="2835" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2841" class="Symbol">(</a><a id="2842" href="Splice.Term.html#2484" class="Function">exts</a> <a id="2847" href="Splice.Term.html#2820" class="Bound">σ</a><a id="2848" class="Symbol">)</a> <a id="2850" href="Splice.Term.html#2826" class="Bound">e</a><a id="2851" class="Symbol">)</a>
 <a id="2853" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2859" href="Splice.Term.html#2859" class="Bound">σ</a> <a id="2861" class="Symbol">(</a><a id="2862" href="Splice.Term.html#2862" class="Bound">e₁</a> <a id="2865" href="Splice.Term.html#1289" class="InductiveConstructor Operator">·</a> <a id="2867" href="Splice.Term.html#2867" class="Bound">e₂</a><a id="2869" class="Symbol">)</a> <a id="2871" class="Symbol">=</a> <a id="2873" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2879" href="Splice.Term.html#2859" class="Bound">σ</a> <a id="2881" href="Splice.Term.html#2862" class="Bound">e₁</a> <a id="2884" href="Splice.Term.html#1289" class="InductiveConstructor Operator">·</a> <a id="2886" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2892" href="Splice.Term.html#2859" class="Bound">σ</a> <a id="2894" href="Splice.Term.html#2867" class="Bound">e₂</a>
 <a id="2897" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2903" href="Splice.Term.html#2903" class="Bound">σ</a> <a id="2905" href="Splice.Term.html#1395" class="InductiveConstructor Operator">⟨</a> <a id="2907" href="Splice.Term.html#2907" class="Bound">e</a> <a id="2909" href="Splice.Term.html#1395" class="InductiveConstructor Operator">⟩</a> <a id="2911" class="Symbol">=</a> <a id="2913" href="Splice.Term.html#1395" class="InductiveConstructor Operator">⟨</a> <a id="2915" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2921" href="Splice.Term.html#2903" class="Bound">σ</a> <a id="2923" href="Splice.Term.html#2907" class="Bound">e</a> <a id="2925" href="Splice.Term.html#1395" class="InductiveConstructor Operator">⟩</a>
-<a id="2927" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2933" href="Splice.Term.html#2933" class="Bound">σ</a> <a id="2935" class="Symbol">(</a><a id="2936" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$</a> <a id="2938" href="Splice.Term.html#2938" class="Bound">e</a><a id="2939" class="Symbol">)</a> <a id="2941" class="Symbol">=</a> <a id="2943" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$</a> <a id="2945" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2951" href="Splice.Term.html#2933" class="Bound">σ</a> <a id="2953" href="Splice.Term.html#2938" class="Bound">e</a></pre></body></html></pre>
+<a id="2927" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2933" href="Splice.Term.html#2933" class="Bound">σ</a> <a id="2935" class="Symbol">(</a><a id="2936" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$</a> <a id="2938" href="Splice.Term.html#2938" class="Bound">e</a><a id="2939" class="Symbol">)</a> <a id="2941" class="Symbol">=</a> <a id="2943" href="Splice.Term.html#1479" class="InductiveConstructor Operator">$</a> <a id="2945" href="Splice.Term.html#2618" class="Function">subst</a> <a id="2951" href="Splice.Term.html#2933" class="Bound">σ</a> <a id="2953" href="Splice.Term.html#2938" class="Bound">e</a></pre>
   </body>
 </html>

@@ -216,75 +216,6 @@
             
           </li>
         
-          <li>
-            
-              <a href="CtxTyp.Categorical.html" class="">
-                Categorical
-              </a>
-            
-            
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Presheaves.html" class="">
-                Presheaves
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Laws.html" class="">
-                Laws
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Renaming.html" class="">
-                Renaming
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Substitution.html" class="">
-                Substitution
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Soundness.html" class="">
-                Soundness
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Adequacy.html" class="">
-                Adequacy
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
-            
-          </li>
-        
       </ul>
     
             
@@ -381,15 +312,6 @@
             
           </li>
         
-          <li>
-            
-              <a href="Pat.Term.Properties.html" class="">
-                Properties
-              </a>
-            
-            
-          </li>
-        
       </ul>
     
             
@@ -419,21 +341,6 @@
                 Substitution
               </a>
             
-            
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="Pat.Substitution.Properties.html" class="">
-                Properties
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
             
           </li>
         
@@ -471,21 +378,6 @@
               </a>
             
             
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="Pat.Denotational.Adequacy.html" class="">
-                Adequacy
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
-            
           </li>
         
       </ul>
@@ -496,8 +388,7 @@
       </ul>
     
     </nav>
-    <pre class="Agda"><!DOCTYPE HTML>
-<html><head><meta charset="utf-8"><title>Data.Irrelevant</title><link rel="stylesheet" href="Agda.css"></head><body><pre class="Agda"><a id="1" class="Comment">------------------------------------------------------------------------</a>
+    <pre class="Agda"><a id="1" class="Comment">------------------------------------------------------------------------</a>
 <a id="74" class="Comment">-- The Agda standard library</a>
 <a id="103" class="Comment">--</a>
 <a id="106" class="Comment">-- Wrapper for the proof irrelevance modality</a>
@@ -512,62 +403,45 @@
 
 <a id="493" class="Keyword">module</a> <a id="500" href="Data.Irrelevant.html" class="Module">Data.Irrelevant</a> <a id="516" class="Keyword">where</a>
 
-<a id="523" class="Keyword">open</a> <a id="528" class="Keyword">import</a> <a id="535" href="Level.html" class="Module">Level</a> <a id="541" class="Keyword">using</a> <a id="547" class="Symbol">(</a><a id="548" href="Agda.Primitive.html#800" class="Postulate">Level</a><a id="553" class="Symbol">)</a>
-<a id="555" class="Keyword">open</a> <a id="560" class="Keyword">import</a> <a id="567" href="Relation.Nullary.Recomputable.Core.html" class="Module">Relation.Nullary.Recomputable.Core</a> <a id="602" class="Keyword">using</a> <a id="608" class="Symbol">(</a><a id="609" href="Relation.Nullary.Recomputable.Core.html#985" class="Function">Recomputable</a><a id="621" class="Symbol">)</a>
+<a id="523" class="Keyword">open</a> <a id="528" class="Keyword">import</a> <a id="535" href="Level.html" class="Module">Level</a> <a id="541" class="Keyword">using</a> <a id="547" class="Symbol">(</a><a id="548" href="Agda.Primitive.html#742" class="Postulate">Level</a><a id="553" class="Symbol">)</a>
 
-<a id="624" class="Keyword">private</a>
-  <a id="634" class="Keyword">variable</a>
-    <a id="647" href="Data.Irrelevant.html#647" class="Generalizable">a</a> <a id="649" href="Data.Irrelevant.html#649" class="Generalizable">b</a> <a id="651" href="Data.Irrelevant.html#651" class="Generalizable">c</a> <a id="653" class="Symbol">:</a> <a id="655" href="Agda.Primitive.html#800" class="Postulate">Level</a>
-    <a id="665" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="667" class="Symbol">:</a> <a id="669" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="673" href="Data.Irrelevant.html#647" class="Generalizable">a</a>
-    <a id="679" href="Data.Irrelevant.html#679" class="Generalizable">B</a> <a id="681" class="Symbol">:</a> <a id="683" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="687" href="Data.Irrelevant.html#649" class="Generalizable">b</a>
-    <a id="693" href="Data.Irrelevant.html#693" class="Generalizable">C</a> <a id="695" class="Symbol">:</a> <a id="697" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="701" href="Data.Irrelevant.html#651" class="Generalizable">c</a>
+<a id="556" class="Keyword">private</a>
+  <a id="566" class="Keyword">variable</a>
+    <a id="579" href="Data.Irrelevant.html#579" class="Generalizable">a</a> <a id="581" href="Data.Irrelevant.html#581" class="Generalizable">b</a> <a id="583" href="Data.Irrelevant.html#583" class="Generalizable">c</a> <a id="585" class="Symbol">:</a> <a id="587" href="Agda.Primitive.html#742" class="Postulate">Level</a>
+    <a id="597" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="599" class="Symbol">:</a> <a id="601" href="Agda.Primitive.html#388" class="Primitive">Set</a> <a id="605" href="Data.Irrelevant.html#579" class="Generalizable">a</a>
+    <a id="611" href="Data.Irrelevant.html#611" class="Generalizable">B</a> <a id="613" class="Symbol">:</a> <a id="615" href="Agda.Primitive.html#388" class="Primitive">Set</a> <a id="619" href="Data.Irrelevant.html#581" class="Generalizable">b</a>
+    <a id="625" href="Data.Irrelevant.html#625" class="Generalizable">C</a> <a id="627" class="Symbol">:</a> <a id="629" href="Agda.Primitive.html#388" class="Primitive">Set</a> <a id="633" href="Data.Irrelevant.html#583" class="Generalizable">c</a>
 
-<a id="704" class="Comment">------------------------------------------------------------------------</a>
-<a id="777" class="Comment">-- Type</a>
+<a id="636" class="Comment">------------------------------------------------------------------------</a>
+<a id="709" class="Comment">-- Type</a>
 
-<a id="786" class="Keyword">record</a> <a id="Irrelevant"></a><a id="793" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="804" class="Symbol">(</a><a id="805" href="Data.Irrelevant.html#805" class="Bound">A</a> <a id="807" class="Symbol">:</a> <a id="809" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="813" href="Data.Irrelevant.html#647" class="Generalizable">a</a><a id="814" class="Symbol">)</a> <a id="816" class="Symbol">:</a> <a id="818" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="822" href="Data.Irrelevant.html#813" class="Bound">a</a> <a id="824" class="Keyword">where</a>
-  <a id="832" class="Keyword">constructor</a> <a id="[_]"></a><a id="844" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[_]</a>
-  <a id="850" class="Keyword">field</a> <a id="856" class="Symbol">.</a><a id="Irrelevant.irrelevant"></a><a id="857" href="Data.Irrelevant.html#857" class="Field">irrelevant</a> <a id="868" class="Symbol">:</a> <a id="870" href="Data.Irrelevant.html#805" class="Bound">A</a>
-<a id="872" class="Keyword">open</a> <a id="877" href="Data.Irrelevant.html#793" class="Module">Irrelevant</a> <a id="888" class="Keyword">public</a>
+<a id="718" class="Keyword">record</a> <a id="Irrelevant"></a><a id="725" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="736" class="Symbol">(</a><a id="737" href="Data.Irrelevant.html#737" class="Bound">A</a> <a id="739" class="Symbol">:</a> <a id="741" href="Agda.Primitive.html#388" class="Primitive">Set</a> <a id="745" href="Data.Irrelevant.html#579" class="Generalizable">a</a><a id="746" class="Symbol">)</a> <a id="748" class="Symbol">:</a> <a id="750" href="Agda.Primitive.html#388" class="Primitive">Set</a> <a id="754" href="Data.Irrelevant.html#745" class="Bound">a</a> <a id="756" class="Keyword">where</a>
+  <a id="764" class="Keyword">constructor</a> <a id="[_]"></a><a id="776" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[_]</a>
+  <a id="782" class="Keyword">field</a> <a id="788" class="Symbol">.</a><a id="Irrelevant.irrelevant"></a><a id="789" href="Data.Irrelevant.html#789" class="Field">irrelevant</a> <a id="800" class="Symbol">:</a> <a id="802" href="Data.Irrelevant.html#737" class="Bound">A</a>
+<a id="804" class="Keyword">open</a> <a id="809" href="Data.Irrelevant.html#725" class="Module">Irrelevant</a> <a id="820" class="Keyword">public</a>
 
-<a id="896" class="Comment">------------------------------------------------------------------------</a>
-<a id="969" class="Comment">-- Relationship with the . modality: wrapped/unwrapped abstraction</a>
+<a id="828" class="Comment">------------------------------------------------------------------------</a>
+<a id="901" class="Comment">-- Algebraic structure: Functor, Appplicative and Monad-like</a>
 
-<a id="λ∙⁻"></a><a id="1037" href="Data.Irrelevant.html#1037" class="Function">λ∙⁻</a> <a id="1041" class="Symbol">:</a> <a id="1043" class="Symbol">(.</a><a id="1045" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1047" class="Symbol">→</a> <a id="1049" href="Data.Irrelevant.html#679" class="Generalizable">B</a><a id="1050" class="Symbol">)</a> <a id="1052" class="Symbol">→</a> <a id="1054" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1065" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1067" class="Symbol">→</a> <a id="1069" href="Data.Irrelevant.html#679" class="Generalizable">B</a>
-<a id="1071" href="Data.Irrelevant.html#1037" class="Function">λ∙⁻</a> <a id="1075" href="Data.Irrelevant.html#1075" class="Bound">f</a> <a id="1077" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1079" href="Data.Irrelevant.html#1079" class="Bound">a</a> <a id="1081" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a> <a id="1083" class="Symbol">=</a> <a id="1085" href="Data.Irrelevant.html#1075" class="Bound">f</a> <a id="1087" href="Data.Irrelevant.html#1079" class="Bound">a</a>
-<a id="1089" class="Symbol">{-#</a> <a id="1093" class="Keyword">INLINE</a> <a id="1100" href="Data.Irrelevant.html#1037" class="Function">λ∙⁻</a> <a id="1104" class="Symbol">#-}</a>
+<a id="map"></a><a id="963" href="Data.Irrelevant.html#963" class="Function">map</a> <a id="967" class="Symbol">:</a> <a id="969" class="Symbol">(</a><a id="970" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="972" class="Symbol">→</a> <a id="974" href="Data.Irrelevant.html#611" class="Generalizable">B</a><a id="975" class="Symbol">)</a> <a id="977" class="Symbol">→</a> <a id="979" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="990" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="992" class="Symbol">→</a> <a id="994" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1005" href="Data.Irrelevant.html#611" class="Generalizable">B</a>
+<a id="1007" href="Data.Irrelevant.html#963" class="Function">map</a> <a id="1011" href="Data.Irrelevant.html#1011" class="Bound">f</a> <a id="1013" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1015" href="Data.Irrelevant.html#1015" class="Bound">a</a> <a id="1017" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a> <a id="1019" class="Symbol">=</a> <a id="1021" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1023" href="Data.Irrelevant.html#1011" class="Bound">f</a> <a id="1025" href="Data.Irrelevant.html#1015" class="Bound">a</a> <a id="1027" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a>
 
-<a id="λ∙⁺"></a><a id="1109" href="Data.Irrelevant.html#1109" class="Function">λ∙⁺</a> <a id="1113" class="Symbol">:</a> <a id="1115" class="Symbol">(</a><a id="1116" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1127" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1129" class="Symbol">→</a> <a id="1131" href="Data.Irrelevant.html#679" class="Generalizable">B</a><a id="1132" class="Symbol">)</a> <a id="1134" class="Symbol">→</a> <a id="1136" class="Symbol">.</a><a id="1137" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1139" class="Symbol">→</a> <a id="1141" href="Data.Irrelevant.html#679" class="Generalizable">B</a>
-<a id="1143" href="Data.Irrelevant.html#1109" class="Function">λ∙⁺</a> <a id="1147" href="Data.Irrelevant.html#1147" class="Bound">f</a> <a id="1149" href="Data.Irrelevant.html#1149" class="Bound">a</a> <a id="1151" class="Symbol">=</a> <a id="1153" href="Data.Irrelevant.html#1147" class="Bound">f</a> <a id="1155" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1157" href="Data.Irrelevant.html#1149" class="Bound">a</a> <a id="1159" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a>
-<a id="1161" class="Symbol">{-#</a> <a id="1165" class="Keyword">INLINE</a> <a id="1172" href="Data.Irrelevant.html#1109" class="Function">λ∙⁺</a> <a id="1176" class="Symbol">#-}</a>
+<a id="pure"></a><a id="1030" href="Data.Irrelevant.html#1030" class="Function">pure</a> <a id="1035" class="Symbol">:</a> <a id="1037" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1039" class="Symbol">→</a> <a id="1041" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1052" href="Data.Irrelevant.html#597" class="Generalizable">A</a>
+<a id="1054" href="Data.Irrelevant.html#1030" class="Function">pure</a> <a id="1059" href="Data.Irrelevant.html#1059" class="Bound">x</a> <a id="1061" class="Symbol">=</a> <a id="1063" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1065" href="Data.Irrelevant.html#1059" class="Bound">x</a> <a id="1067" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a>
 
-<a id="1181" class="Comment">-- Irrelevant types are Recomputable</a>
+<a id="1070" class="Keyword">infixl</a> <a id="1077" class="Number">4</a> <a id="1079" href="Data.Irrelevant.html#1085" class="Function Operator">_&lt;*&gt;_</a>
+<a id="_&lt;*&gt;_"></a><a id="1085" href="Data.Irrelevant.html#1085" class="Function Operator">_&lt;*&gt;_</a> <a id="1091" class="Symbol">:</a> <a id="1093" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1104" class="Symbol">(</a><a id="1105" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1107" class="Symbol">→</a> <a id="1109" href="Data.Irrelevant.html#611" class="Generalizable">B</a><a id="1110" class="Symbol">)</a> <a id="1112" class="Symbol">→</a> <a id="1114" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1125" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1127" class="Symbol">→</a> <a id="1129" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1140" href="Data.Irrelevant.html#611" class="Generalizable">B</a>
+<a id="1142" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1144" href="Data.Irrelevant.html#1144" class="Bound">f</a> <a id="1146" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a> <a id="1148" href="Data.Irrelevant.html#1085" class="Function Operator">&lt;*&gt;</a> <a id="1152" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1154" href="Data.Irrelevant.html#1154" class="Bound">a</a> <a id="1156" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a> <a id="1158" class="Symbol">=</a> <a id="1160" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1162" href="Data.Irrelevant.html#1144" class="Bound">f</a> <a id="1164" href="Data.Irrelevant.html#1154" class="Bound">a</a> <a id="1166" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a>
 
-<a id="1219" class="Comment">-- recompute : Recomputable (Irrelevant A)</a>
-<a id="1262" class="Comment">-- recompute [ a ] .irrelevant = a</a>
+<a id="1169" class="Keyword">infixl</a> <a id="1176" class="Number">1</a> <a id="1178" href="Data.Irrelevant.html#1184" class="Function Operator">_&gt;&gt;=_</a>
+<a id="_&gt;&gt;=_"></a><a id="1184" href="Data.Irrelevant.html#1184" class="Function Operator">_&gt;&gt;=_</a> <a id="1190" class="Symbol">:</a> <a id="1192" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1203" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1205" class="Symbol">→</a> <a id="1207" class="Symbol">(.</a><a id="1209" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1211" class="Symbol">→</a> <a id="1213" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1224" href="Data.Irrelevant.html#611" class="Generalizable">B</a><a id="1225" class="Symbol">)</a> <a id="1227" class="Symbol">→</a> <a id="1229" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1240" href="Data.Irrelevant.html#611" class="Generalizable">B</a>
+<a id="1242" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">[</a> <a id="1244" href="Data.Irrelevant.html#1244" class="Bound">a</a> <a id="1246" href="Data.Irrelevant.html#776" class="InductiveConstructor Operator">]</a> <a id="1248" href="Data.Irrelevant.html#1184" class="Function Operator">&gt;&gt;=</a> <a id="1252" href="Data.Irrelevant.html#1252" class="Bound">f</a> <a id="1254" class="Symbol">=</a> <a id="1256" href="Data.Irrelevant.html#1252" class="Bound">f</a> <a id="1258" href="Data.Irrelevant.html#1244" class="Bound">a</a>
 
-<a id="1298" class="Comment">------------------------------------------------------------------------</a>
-<a id="1371" class="Comment">-- Algebraic structure: Functor, Appplicative and Monad</a>
+<a id="1261" class="Comment">------------------------------------------------------------------------</a>
+<a id="1334" class="Comment">-- Other functions</a>
 
-<a id="map"></a><a id="1428" href="Data.Irrelevant.html#1428" class="Function">map</a> <a id="1432" class="Symbol">:</a> <a id="1434" class="Symbol">(</a><a id="1435" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1437" class="Symbol">→</a> <a id="1439" href="Data.Irrelevant.html#679" class="Generalizable">B</a><a id="1440" class="Symbol">)</a> <a id="1442" class="Symbol">→</a> <a id="1444" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1455" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1457" class="Symbol">→</a> <a id="1459" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1470" href="Data.Irrelevant.html#679" class="Generalizable">B</a>
-<a id="1472" href="Data.Irrelevant.html#1428" class="Function">map</a> <a id="1476" href="Data.Irrelevant.html#1476" class="Bound">f</a> <a id="1478" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1480" href="Data.Irrelevant.html#1480" class="Bound">a</a> <a id="1482" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a> <a id="1484" class="Symbol">=</a> <a id="1486" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1488" href="Data.Irrelevant.html#1476" class="Bound">f</a> <a id="1490" href="Data.Irrelevant.html#1480" class="Bound">a</a> <a id="1492" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a>
-
-<a id="pure"></a><a id="1495" href="Data.Irrelevant.html#1495" class="Function">pure</a> <a id="1500" class="Symbol">:</a> <a id="1502" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1504" class="Symbol">→</a> <a id="1506" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1517" href="Data.Irrelevant.html#665" class="Generalizable">A</a>
-<a id="1519" href="Data.Irrelevant.html#1495" class="Function">pure</a> <a id="1524" href="Data.Irrelevant.html#1524" class="Bound">x</a> <a id="1526" class="Symbol">=</a> <a id="1528" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1530" href="Data.Irrelevant.html#1524" class="Bound">x</a> <a id="1532" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a>
-
-<a id="1535" class="Keyword">infixl</a> <a id="1542" class="Number">4</a> <a id="1544" href="Data.Irrelevant.html#1550" class="Function Operator">_&lt;*&gt;_</a>
-<a id="_&lt;*&gt;_"></a><a id="1550" href="Data.Irrelevant.html#1550" class="Function Operator">_&lt;*&gt;_</a> <a id="1556" class="Symbol">:</a> <a id="1558" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1569" class="Symbol">(</a><a id="1570" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1572" class="Symbol">→</a> <a id="1574" href="Data.Irrelevant.html#679" class="Generalizable">B</a><a id="1575" class="Symbol">)</a> <a id="1577" class="Symbol">→</a> <a id="1579" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1590" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1592" class="Symbol">→</a> <a id="1594" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1605" href="Data.Irrelevant.html#679" class="Generalizable">B</a>
-<a id="1607" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1609" href="Data.Irrelevant.html#1609" class="Bound">f</a> <a id="1611" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a> <a id="1613" href="Data.Irrelevant.html#1550" class="Function Operator">&lt;*&gt;</a> <a id="1617" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1619" href="Data.Irrelevant.html#1619" class="Bound">a</a> <a id="1621" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a> <a id="1623" class="Symbol">=</a> <a id="1625" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">[</a> <a id="1627" href="Data.Irrelevant.html#1609" class="Bound">f</a> <a id="1629" href="Data.Irrelevant.html#1619" class="Bound">a</a> <a id="1631" href="Data.Irrelevant.html#844" class="InductiveConstructor Operator">]</a>
-
-<a id="1634" class="Comment">-- infixl 1 _&gt;&gt;=_</a>
-<a id="1652" class="Comment">-- _&gt;&gt;=_ : Irrelevant A → (A → Irrelevant B) → Irrelevant B</a>
-<a id="1712" class="Comment">-- [ a ] &gt;&gt;= f = recompute (f a)</a>
-
-<a id="1746" class="Comment">------------------------------------------------------------------------</a>
-<a id="1819" class="Comment">-- Other functions</a>
-
-<a id="zipWith"></a><a id="1839" href="Data.Irrelevant.html#1839" class="Function">zipWith</a> <a id="1847" class="Symbol">:</a> <a id="1849" class="Symbol">(</a><a id="1850" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1852" class="Symbol">→</a> <a id="1854" href="Data.Irrelevant.html#679" class="Generalizable">B</a> <a id="1856" class="Symbol">→</a> <a id="1858" href="Data.Irrelevant.html#693" class="Generalizable">C</a><a id="1859" class="Symbol">)</a> <a id="1861" class="Symbol">→</a> <a id="1863" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1874" href="Data.Irrelevant.html#665" class="Generalizable">A</a> <a id="1876" class="Symbol">→</a> <a id="1878" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1889" href="Data.Irrelevant.html#679" class="Generalizable">B</a> <a id="1891" class="Symbol">→</a> <a id="1893" href="Data.Irrelevant.html#793" class="Record">Irrelevant</a> <a id="1904" href="Data.Irrelevant.html#693" class="Generalizable">C</a>
-<a id="1906" href="Data.Irrelevant.html#1839" class="Function">zipWith</a> <a id="1914" href="Data.Irrelevant.html#1914" class="Bound">f</a> <a id="1916" href="Data.Irrelevant.html#1916" class="Bound">a</a> <a id="1918" href="Data.Irrelevant.html#1918" class="Bound">b</a> <a id="1920" class="Symbol">=</a> <a id="1922" class="Symbol">⦇</a> <a id="1924" href="Data.Irrelevant.html#1914" class="Bound">f</a> <a id="1926" href="Data.Irrelevant.html#1916" class="Bound">a</a> <a id="1928" href="Data.Irrelevant.html#1918" class="Bound">b</a> <a id="1930" class="Symbol">⦈</a>
-</pre></body></html></pre>
+<a id="zipWith"></a><a id="1354" href="Data.Irrelevant.html#1354" class="Function">zipWith</a> <a id="1362" class="Symbol">:</a> <a id="1364" class="Symbol">(</a><a id="1365" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1367" class="Symbol">→</a> <a id="1369" href="Data.Irrelevant.html#611" class="Generalizable">B</a> <a id="1371" class="Symbol">→</a> <a id="1373" href="Data.Irrelevant.html#625" class="Generalizable">C</a><a id="1374" class="Symbol">)</a> <a id="1376" class="Symbol">→</a> <a id="1378" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1389" href="Data.Irrelevant.html#597" class="Generalizable">A</a> <a id="1391" class="Symbol">→</a> <a id="1393" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1404" href="Data.Irrelevant.html#611" class="Generalizable">B</a> <a id="1406" class="Symbol">→</a> <a id="1408" href="Data.Irrelevant.html#725" class="Record">Irrelevant</a> <a id="1419" href="Data.Irrelevant.html#625" class="Generalizable">C</a>
+<a id="1421" href="Data.Irrelevant.html#1354" class="Function">zipWith</a> <a id="1429" href="Data.Irrelevant.html#1429" class="Bound">f</a> <a id="1431" href="Data.Irrelevant.html#1431" class="Bound">a</a> <a id="1433" href="Data.Irrelevant.html#1433" class="Bound">b</a> <a id="1435" class="Symbol">=</a> <a id="1437" class="Symbol">⦇</a> <a id="1439" href="Data.Irrelevant.html#1429" class="Bound">f</a> <a id="1441" href="Data.Irrelevant.html#1431" class="Bound">a</a> <a id="1443" href="Data.Irrelevant.html#1433" class="Bound">b</a> <a id="1445" class="Symbol">⦈</a>
+</pre>
   </body>
 </html>

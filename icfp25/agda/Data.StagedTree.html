@@ -216,75 +216,6 @@
             
           </li>
         
-          <li>
-            
-              <a href="CtxTyp.Categorical.html" class="">
-                Categorical
-              </a>
-            
-            
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Presheaves.html" class="">
-                Presheaves
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Laws.html" class="">
-                Laws
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Renaming.html" class="">
-                Renaming
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Substitution.html" class="">
-                Substitution
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Soundness.html" class="">
-                Soundness
-              </a>
-            
-            
-          </li>
-        
-          <li>
-            
-              <a href="CtxTyp.Categorical.Adequacy.html" class="">
-                Adequacy
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
-            
-          </li>
-        
       </ul>
     
             
@@ -381,15 +312,6 @@
             
           </li>
         
-          <li>
-            
-              <a href="Pat.Term.Properties.html" class="">
-                Properties
-              </a>
-            
-            
-          </li>
-        
       </ul>
     
             
@@ -419,21 +341,6 @@
                 Substitution
               </a>
             
-            
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="Pat.Substitution.Properties.html" class="">
-                Properties
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
             
           </li>
         
@@ -471,21 +378,6 @@
               </a>
             
             
-              
-      <ul class="module-tree">
-        
-          <li>
-            
-              <a href="Pat.Denotational.Adequacy.html" class="">
-                Adequacy
-              </a>
-            
-            
-          </li>
-        
-      </ul>
-    
-            
           </li>
         
       </ul>
@@ -496,18 +388,17 @@
       </ul>
     
     </nav>
-    <pre class="Agda"><!DOCTYPE HTML>
-<html><head><meta charset="utf-8"><title>Data.StagedTree</title><link rel="stylesheet" href="Agda.css"></head><body><pre class="Agda"><a id="1" class="Comment">{-|
+    <pre class="Agda"><a id="1" class="Comment">{-|
 This module defines intrinsically well-staged rose trees,
 and re-exports the StagedList module with StagedList renamed to StagedForest.
 The module is parameterized by a ℕ-indexed type Item that represents the types of items stored in the tree.
 -}</a>
 
 <a id="253" class="Symbol">{-#</a> <a id="257" class="Keyword">OPTIONS</a> <a id="265" class="Pragma">--safe</a> <a id="272" class="Symbol">#-}</a>
-<a id="276" class="Keyword">open</a> <a id="281" class="Keyword">import</a> <a id="288" href="Data.Nat.html" class="Module">Data.Nat</a> <a id="297" class="Keyword">using</a> <a id="303" class="Symbol">(</a><a id="304" href="Data.Nat.Base.html#1062" class="Datatype">ℕ</a><a id="305" class="Symbol">)</a>
-<a id="307" class="Keyword">module</a> <a id="314" href="Data.StagedTree.html" class="Module">Data.StagedTree</a> <a id="330" class="Symbol">(</a><a id="331" href="Data.StagedTree.html#331" class="Bound">Item</a> <a id="336" class="Symbol">:</a> <a id="338" href="Data.Nat.Base.html#1062" class="Datatype">ℕ</a> <a id="340" class="Symbol">→</a> <a id="342" href="Agda.Primitive.html#446" class="Primitive">Set</a><a id="345" class="Symbol">)</a> <a id="347" class="Keyword">where</a>
+<a id="276" class="Keyword">open</a> <a id="281" class="Keyword">import</a> <a id="288" href="Data.Nat.html" class="Module">Data.Nat</a> <a id="297" class="Keyword">using</a> <a id="303" class="Symbol">(</a><a id="304" href="Agda.Builtin.Nat.html#203" class="Datatype">ℕ</a><a id="305" class="Symbol">)</a>
+<a id="307" class="Keyword">module</a> <a id="314" href="Data.StagedTree.html" class="Module">Data.StagedTree</a> <a id="330" class="Symbol">(</a><a id="331" href="Data.StagedTree.html#331" class="Bound">Item</a> <a id="336" class="Symbol">:</a> <a id="338" href="Agda.Builtin.Nat.html#203" class="Datatype">ℕ</a> <a id="340" class="Symbol">→</a> <a id="342" href="Agda.Primitive.html#388" class="Primitive">Set</a><a id="345" class="Symbol">)</a> <a id="347" class="Keyword">where</a>
 
-<a id="354" class="Keyword">open</a> <a id="359" class="Keyword">import</a> <a id="366" href="Data.StagedList.html" class="Module">Data.StagedList</a> <a id="382" class="Keyword">using</a> <a id="388" class="Symbol">(</a><a id="389" href="Data.StagedList.html#1956" class="Datatype">StagedList</a><a id="399" class="Symbol">)</a>
+<a id="354" class="Keyword">open</a> <a id="359" class="Keyword">import</a> <a id="366" href="Data.StagedList.html" class="Module">Data.StagedList</a> <a id="382" class="Keyword">using</a> <a id="388" class="Symbol">(</a><a id="389" href="Data.StagedList.html#1876" class="Datatype">StagedList</a><a id="399" class="Symbol">)</a>
 
 <a id="402" class="Comment">{- |
 Rose tree data structure built from staged lists.
@@ -518,14 +409,14 @@ Fields:
   item: An item at stage n
 -}</a>
 <a id="648" class="Keyword">infix</a> <a id="654" class="Number">4</a> <a id="656" href="Data.StagedTree.html#724" class="InductiveConstructor Operator">_⊢_</a>
-<a id="660" class="Keyword">record</a> <a id="StagedTree"></a><a id="667" href="Data.StagedTree.html#667" class="Record">StagedTree</a> <a id="678" class="Symbol">(</a><a id="679" href="Data.StagedTree.html#679" class="Bound">n</a> <a id="681" class="Symbol">:</a> <a id="683" href="Data.Nat.Base.html#1062" class="Datatype">ℕ</a><a id="684" class="Symbol">)</a> <a id="686" class="Symbol">:</a> <a id="688" href="Agda.Primitive.html#446" class="Primitive">Set</a> <a id="692" class="Keyword">where</a>
+<a id="660" class="Keyword">record</a> <a id="StagedTree"></a><a id="667" href="Data.StagedTree.html#667" class="Record">StagedTree</a> <a id="678" class="Symbol">(</a><a id="679" href="Data.StagedTree.html#679" class="Bound">n</a> <a id="681" class="Symbol">:</a> <a id="683" href="Agda.Builtin.Nat.html#203" class="Datatype">ℕ</a><a id="684" class="Symbol">)</a> <a id="686" class="Symbol">:</a> <a id="688" href="Agda.Primitive.html#388" class="Primitive">Set</a> <a id="692" class="Keyword">where</a>
   <a id="700" class="Keyword">inductive</a>
   <a id="712" class="Keyword">constructor</a> <a id="_⊢_"></a><a id="724" href="Data.StagedTree.html#724" class="InductiveConstructor Operator">_⊢_</a>
   <a id="730" class="Keyword">field</a>
-    <a id="StagedTree.children"></a><a id="740" href="Data.StagedTree.html#740" class="Field">children</a> <a id="749" class="Symbol">:</a> <a id="751" href="Data.StagedList.html#1956" class="Datatype">StagedList</a> <a id="762" href="Data.StagedTree.html#667" class="Record">StagedTree</a> <a id="773" href="Data.StagedTree.html#679" class="Bound">n</a>
+    <a id="StagedTree.children"></a><a id="740" href="Data.StagedTree.html#740" class="Field">children</a> <a id="749" class="Symbol">:</a> <a id="751" href="Data.StagedList.html#1876" class="Datatype">StagedList</a> <a id="762" href="Data.StagedTree.html#667" class="Record">StagedTree</a> <a id="773" href="Data.StagedTree.html#679" class="Bound">n</a>
     <a id="StagedTree.item"></a><a id="779" href="Data.StagedTree.html#779" class="Field">item</a> <a id="784" class="Symbol">:</a> <a id="786" href="Data.StagedTree.html#331" class="Bound">Item</a> <a id="791" href="Data.StagedTree.html#679" class="Bound">n</a>
 
 <a id="794" class="Comment">-- | A StagedForest n is a list of StagedTrees at level ≥ n.</a>
-<a id="855" class="Keyword">open</a> <a id="860" class="Keyword">import</a> <a id="867" href="Data.StagedList.html" class="Module">Data.StagedList</a> <a id="883" href="Data.StagedTree.html#667" class="Record">StagedTree</a> <a id="894" class="Keyword">renaming</a> <a id="903" class="Symbol">(</a><a id="904" href="Data.StagedList.html#1956" class="Datatype">StagedList</a> <a id="915" class="Symbol">to</a> <a id="918" class="Datatype">StagedForest</a><a id="930" class="Symbol">)</a> <a id="932" class="Keyword">public</a></pre></body></html></pre>
+<a id="855" class="Keyword">open</a> <a id="860" class="Keyword">import</a> <a id="867" href="Data.StagedList.html" class="Module">Data.StagedList</a> <a id="883" href="Data.StagedTree.html#667" class="Record">StagedTree</a> <a id="894" class="Keyword">renaming</a> <a id="903" class="Symbol">(</a><a id="904" href="Data.StagedList.html#1876" class="Datatype">StagedList</a> <a id="915" class="Symbol">to</a> <a id="918" class="Datatype">StagedForest</a><a id="930" class="Symbol">)</a> <a id="932" class="Keyword">public</a></pre>
   </body>
 </html>
